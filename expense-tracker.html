@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Expense Tracker</title>
+  <link rel="stylesheet" href="expense-tracker.css">
+</head>
+<body>
+
+  <div class="container">
+
+    <div class="title">
+      <h1>
+        MyExpense <span>Tracker</span>
+      </h1>
+    </div>
+
+    <div class="budget-container">
+      <p class="budget">
+        Total Budget <input class="js-input-budget input-budget" type="number">
+      </p>
+
+      <p class="spent">
+        Total spent <span class="js-total-spent"></span>
+      </p>
+
+      <div class="split-line"></div>
+
+      <p class="balance">
+        Remaining <span class="js-balance expense-balance"></span>
+      </p>
+    </div>
+
+    <div class="paragraph">
+      Add Expense
+    </div>
+
+    <div>
+      <input class="js-input-category input-category" placeholder="Category">
+    </div>
+
+    <div>
+      <input class="js-input-amount input-amount" type="number" placeholder="Amount">
+    </div>
+
+    <button class="add-btn" onclick="
+      addToExpenses();
+      calculateExpenses();
+    ">
+      Add to Expenses
+    </button>
+
+    <div class="js-expenses"></div>
+  </div>
+
+  <script src="expense-tracker.js"></script>
+</body>
+</html>

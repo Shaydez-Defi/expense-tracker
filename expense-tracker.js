@@ -85,3 +85,15 @@ function calculateExpenses () {
 
 
 }
+
+function modeSwitch () {
+  const button = document.querySelector('.js-mode-switch-btn');
+  const body = document.body;
+  if (button.innerText === 'Dark') {
+    document.querySelector('.js-mode-switch-btn').innerText = 'Light';
+    body.classList.add('light-mode');
+  } else {
+    document.querySelector('.js-mode-switch-btn').innerHTML = 'Dark';
+    body.classList.remove('light-mode')
+  }
+}
